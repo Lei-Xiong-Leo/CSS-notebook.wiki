@@ -1,4 +1,4 @@
-# 1. divide target into common components
+# 1. divide targets into common components
 # 2. use pseudo-class to implement
 ```
 //CSS code
